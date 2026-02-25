@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋 I'm Pavan
+🎓 Electronics Engineering Student  
+📍 Arasikere, Hassan(D), Karnataka(S), India  
+💻 Interested in |Basic C | Digital Electronic | Embedded | Embedded C| Verilog | VLSI  
+🚀 Currently Learning verilog and RISC-V processers 
+🎯 Dream Company: Qualcomm,  
 
-<!--
-**Pavanvk963/Pavanvk963** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧠 Skills
 
-Here are some ideas to get you started:
+- Verilog (Beginner)
+- RISC-V Architecture
+- Assembly Programming
+- Digital Electronics
+- Basic C Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+🔹 RISC-V Basics (Coming Soon)  
+🔹 Verilog ALU Design (Coming Soon)  
+🔹 5 Stage Pipeline Implementation (Learning Phase) 
+
+## 📈 Goal
+
+To become a strong VLSI / Embedded Engineer and work on real processor design.
