@@ -1,15 +1,15 @@
 # Hi  I'm Pavan
 🎓 Electronics Engineering Student  
 📍 Arasikere, Hassan(D), Karnataka(S), India  
-💻 Interested in |Basic C | Digital Electronic | Embedded system | Embedded C| Verilog | VLSI desig  
+💻 Interested in |Basic C | Digital Electronic | Embedded system | Embedded C programming | Verilog | VLSI design  
 🚀 Currently Learning verilog and RISC-V processers 
-🎯 Dream Company: Qualcomm,  
+🎯 Dream : leading semiconductor companys
 
 # 🧠 Skills
 
 - Verilog (Beginner)
 - RISC-V Architecture
-- Assembly Programming
+- Embedded systems
 - Digital Electronics
 - Basic C Programming
 
@@ -20,5 +20,5 @@
 🔹 5 Stage Pipeline Implementation (Learning Phase) 
 
 # 📈 Goal
-
+My goal is to become a successful RTL design engineer.
 To become a strong VLSI / Embedded Engineer and work on real processor design.
